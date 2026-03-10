@@ -1,0 +1,24 @@
+# --- .NET / C# ---
+bin/
+obj/
+publish/
+appsettings.Development.json
+
+# --- Omitir Docker por completo ---
+# Esto hace que estos archivos NO se suban a GitHub
+Dockerfile
+docker-compose.yml
+docker-compose.override.yml
+.dockerignore
+data/
+db/
+mongo_data/
+
+# --- VS Code / IDEs ---
+.vscode/
+.vs/
+.idea/
+*.suo
+
+# --- OS ---
+.DS_Store
